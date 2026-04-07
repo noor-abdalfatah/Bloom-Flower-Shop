@@ -17,5 +17,3 @@ A modern, responsive flower shop website showcasing fresh flowers, bouquets, and
 - HTML5
 - CSS3
 - Google Fonts (Pacifico)
-
-![Bloom Flower Shop Preview](images/preview.png)
